@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Hancock gaming community — connect, compete and play." />
+  <title>Assinment</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=Roboto+Condensed:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --pink: #ff315c; --bg: #0b0b0d; --panel: #202022; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--bg); color: #f7f7f7; font-family: "Roboto Condensed", sans-serif; }
+    .display { font-family: "Barlow Condensed", sans-serif; }
+    .hero { min-height: 560px; position: relative; overflow: hidden; isolation: isolate; }
+    .hero::before { content: ""; position: absolute; z-index: -2; inset: 0; background: radial-gradient(ellipse at 78% 48%, #211417 0%, #0b0b0d 48%, #09090b 100%); }
+    .hero-ring { position: absolute; z-index: -1; width: 430px; height: 430px; border: 62px solid var(--pink); border-radius: 50%; right: 3%; top: 145px; }
+    .hero-art { position: absolute; right: -1%; top: 44px; width: min(51%, 650px); height: 490px; object-fit: cover; object-position: center; mix-blend-mode: screen; mask-image: linear-gradient(to right, transparent 0%, #000 13%, #000 100%); }
+    .nav-link { transition: color .2s ease; }
+    .nav-link:hover { color: var(--pink); }
+    .pink-line { display: inline-block; width: 58px; height: 2px; background: var(--pink); vertical-align: middle; margin-left: 12px; }
+    .stat-card { background: linear-gradient(145deg, #242426, #1c1c1e); border-radius: 0 24px 0 24px; }
+    .stat-number { font-family: "Barlow Condensed", sans-serif; }
+    @media (max-width: 760px) {
+      .hero { min-height: 690px; }
+      .hero-art { width: 100%; height: 390px; top: 270px; right: -12%; opacity: .82; }
+      .hero-ring { width: 310px; height: 310px; border-width: 45px; top: 345px; right: 2%; }
+      .hero-copy { padding-top: 95px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .desktop-nav { display: none; }
+    }
+    @media (min-width: 761px) and (max-width: 1050px) {
+      .hero-art { width: 55%; right: -6%; }
+      .hero-ring { right: -2%; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header class="absolute z-20 top-0 left-0 w-full">
+    <nav class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
+      <img src="assets/logo (1).png" alt="">
+      <div class="desktop-nav flex items-center gap-7 text-[11px]">
+        <a class="nav-link" href="#home">Home</a>
+        <a class="nav-link" href="#about">About us</a>
+        <a class="nav-link" href="#tournament">Tournament</a>
+        <a class="nav-link" href="#store">Store</a>
+        <a class="nav-link" href="#team">Team</a>
+        <a class="nav-link" href="#faq">FAQ</a>
+        <a class="nav-link" href="#contact">Contact Us</a>
+      </div>
+      <div class="flex items-center gap-4 text-sm">
+        <button aria-label="Language" class="hover:text-[#ff315c]">◎</button>
+        <a href="#signin" class="text-[11px] hover:text-[#ff315c]">♧ Sign In</a>
+        <button aria-label="Search" class="text-lg hover:text-[#ff315c]">⌕</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="home" class="hero">
+      
+      <img class="hero-art" src="assets/bannar.jpeg" alt="Futuristic gaming robot character">
+      <div class="max-w-6xl mx-auto px-6 relative">
+        <div class="hero-copy pt-[190px] relative z-10 max-w-[480px]">
+          <p class="display text-[17px] tracking-[2px] text-gray-200 mb-1">LIFE TIME</p>
+          <h1 class="display text-4xl md:text-[42px] leading-none font-bold tracking-wide uppercase">
+            Gaming Experience <span class="inline-block w-10 h-[2px] bg-white align-middle ml-2"></span>
+          </h1>
+
+        </div>
+        <div class="absolute left-6 bottom-12 flex gap-3 text-[13px]">
+          <a aria-label="Facebook" href="#" class="rounded-full bg-white/90 text-black w-5 h-5 flex items-center justify-center font-bold">f</a>
+          <a aria-label="LinkedIn" href="#" class="rounded-full bg-white/90 text-black w-5 h-5 flex items-center justify-center font-bold text-[10px]">in</a>
+          <a aria-label="Twitter" href="#" class="rounded-full bg-white/90 text-black w-5 h-5 flex items-center justify-center font-bold">♥</a>
+          <a aria-label="Instagram" href="#" class="rounded-full bg-white/90 text-black w-5 h-5 flex items-center justify-center font-bold">◎</a>
+        </div>
+        
+
+        <a href="#" class="inline-flex items-center gap-2  bg-white text-black text-[11px] font-semibold px-4  py-3 mt-14   hover:bg-[#ff315c] hover:text-white transition">
+            View More<span class="text-base leading-none">»</span>
+          </a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-[#111113] py-7 md:py-8">
+      <div class="max-w-6xl mx-auto px-6">
+        <h2 class="display text-2xl md:text-[27px] font-bold tracking-[2px] uppercase leading-tight">
+          About the Biggest Hancock<br>Community <span class="pink-line"></span>
+        </h2>
+        <div class="about-grid grid grid-cols-2 gap-9 md:gap-12 mt-7 items-center">
+          <div class="relative pl-0 pr-1">
+            <span class="absolute -top-1 -left-1 w-[74px] h-[4px] bg-[#ff315c]"></span>
+            <span class="absolute -top-1 -left-1 w-[4px] h-[70px] bg-[#ff315c]"></span>
+            <img src="assets/bannar 2.png" alt="Player enjoying a gaming tournament" class="w-full h-[220px] object-cover">
+          </div>
+          <div>
+            <h3 class="display text-xl font-bold tracking-wide uppercase mb-2">Most Popular Gaming Platform.</h3>
+            <ul class="text-[12px] leading-[1.9] text-gray-300">
+              <li><span class="text-[#ff315c] mr-2">✓</span>World Biggest Community &amp; Gaming Server</li>
+              <li><span class="text-[#ff315c] mr-2">✓</span>Friendly Clan &amp; Rules</li>
+              <li><span class="text-[#ff315c] mr-2">✓</span>We Provide Gaming Accessories</li>
+              <li><span class="text-[#ff315c] mr-2">✓</span>Largest Online Gaming Community &amp; Shop</li>
+              <li><span class="text-[#ff315c] mr-2">✓</span>Hancock reaches more than 50 million users</li>
+              <li><span class="text-[#ff315c] mr-2">✓</span>We are leading global media brand for games</li>
+            </ul>
+            <p class="text-[11px] leading-relaxed text-gray-400 mt-2 max-w-lg">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Ex illo sed odio temporibus magni quia eveniet odit placeat repellat quod ipsum modi necessitatibus, dolorum officia!
+            </p>
+            <a href="#tournament" class="inline-flex items-center gap-2 bg-[#202022] px-4 py-2 mt-3 text-[11px] hover:bg-[#ff315c] transition">View More <span class="text-base">»</span></a>
+          </div>
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats grid grid-cols-4 gap-3 md:gap-4 mt-7" id="team">
+          <div class="stat-card min-h-[94px] flex flex-col items-center justify-center">
+            <div class="stat-number text-3xl font-bold">112 <span class="text-[#ff315c]">k.</span></div>
+            <p class="text-[11px] text-gray-300 mt-1">Community Earning</p>
+          </div>
+          <div class="stat-card min-h-[94px] flex flex-col items-center justify-center">
+            <div class="stat-number text-3xl font-bold">12M<span class="text-[#ff315c]">.</span></div>
+            <p class="text-[11px] text-gray-300 mt-1">Total Member</p>
+          </div>
+          <div class="stat-card min-h-[94px] flex flex-col items-center justify-center">
+            <div class="stat-number text-3xl font-bold">100k<span class="text-[#ff315c]">.</span></div>
+            <p class="text-[11px] text-gray-300 mt-1">Streams Complete</p>
+          </div>
+          <div class="stat-card min-h-[94px] flex flex-col items-center justify-center">
+            <div class="stat-number text-3xl font-bold">844<span class="text-[#ff315c]">.</span></div>
+            <p class="text-[11px] text-gray-300 mt-1">Total Sponsors</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer id="contact" class="bg-[#0b0b0d] py-5 text-center text-xs text-gray-500">
+    © 2026 Hancock Gaming Community. All rights reserved.
+  </footer>
+</body>
+</html>
